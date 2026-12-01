@@ -1,5 +1,5 @@
 {
-  "name": "@seila/server",
+  "name": "seila-backend",
   "version": "1.0.0",
   "private": true,
   "main": "src/server.js",
